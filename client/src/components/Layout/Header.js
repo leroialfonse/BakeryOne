@@ -41,6 +41,9 @@ const Header = () => {
                             <li className="nav-item" >
                                 <NavLink to="/Home" className="nav-link" >Home</NavLink>
                             </li>
+                              <li className="nav-item" >
+                                <NavLink to="/about" className="nav-link" >About Us</NavLink>
+                            </li>
                             <li className="nav-item dropdown">
                                 <Link className="nav-link dropdown-toggle" to={'/categories'} data-bs-toggle="dropdown" >
                                     Categories
