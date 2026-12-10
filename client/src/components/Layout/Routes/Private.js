@@ -7,7 +7,7 @@ import Spinner from "../../Spinner";
 
 export default function PrivateRoute() {
     const [ok, setOk] = useState(false)
-    const [auth, _setAuth] = useAuth();
+    const [auth, setAuth] = useAuth();
 
     useEffect(() => {
         const authCheck = async () => {
