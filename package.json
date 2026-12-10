@@ -30,6 +30,7 @@
     "node-addon-api": "^7.0.0",
     "nodemon": "^2.0.22",
     "react-lazy-load-image-component": "^1.6.0",
+    "react-scripts": "^5.0.1",
     "slugify": "^1.6.6"
   },
   "allowScripts": {
