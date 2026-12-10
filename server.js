@@ -11,7 +11,10 @@ import categoryRoutes from './routes/categoryRoutes.js'
 import productRoutes from './routes/productRoutes.js'
 import path from 'path';
 import { fileURLToPath } from 'url';
+import 'nwsapi';
 // const path = require('path');
+
+
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -24,6 +27,10 @@ connectDB();
 
 // REST Obj 
 const app = express();
+
+if (window.NW && window.NW.Dom) {
+    window.NW.Dom.install();
+}
 
 // middlewares 
 app.use(express.json());
