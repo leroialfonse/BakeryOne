@@ -28,7 +28,7 @@ connectDB();
 // REST Obj 
 const app = express();
 
-if (window.NW && window.NW.Dom) {
+if (typeof window !== "undefined" && window.NW && window.NW.Dom) {
     window.NW.Dom.install();
 }
 
