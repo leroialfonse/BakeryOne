@@ -33,7 +33,7 @@ const Header = () => {
                         <span className="navbar-toggler-icon" />
                     </button>
                     <div className="collapse navbar-collapse" id="navbarTogglerDemo01">
-                        <div><Link to="/Home" className="navbar-brand-name">Sweetie Pie</Link></div>
+                        <div><Link to="/home" className="navbar-brand-name">Sweetie Pie</Link></div>
 
                         <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
 
