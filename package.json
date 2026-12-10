@@ -1,7 +1,7 @@
 {
-  "name": "ecomm2023",
+  "name": "SweetiePie",
   "version": "1.0.0",
-  "proxy": "http://localhost:3000/",
+  "proxy": "http://localhost:4000/",
   "description": "ecommerce rest API with React",
   "main": "server.js",
   "type": "module",
