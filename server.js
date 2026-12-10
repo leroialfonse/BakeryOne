@@ -46,14 +46,14 @@ app.use('/*', function (req, res) {
     res.sendFile(path.join(__dirname, './client/build/index.html'))
 })
 
-// app.get('/', function (req, res) {
+app.get('/', function (req, res) {
 
-//     res.sendFile(path.join(__dirname, '*')),
-//         function (err) {
-//             console.log(err)
-//             res.status(500).send(err)
-//         }
-// })
+    res.sendFile(path.join(__dirname, '*')),
+        function (err) {
+            console.log(err)
+            res.status(500).send(err)
+        }
+})
 
 
 app.use('/*', function (req, res) {
