@@ -70,7 +70,7 @@ const ProductDetails = () => {
                     <h1 className='text-center splash2'>The Details</h1>
                     <h3 className='splash'>{product.name}</h3>
                     <h5 className='text-center'>What to know: {product.description}</h5>
-                    <div className='d-flex' style={{ justifyContent: 'space-evenly' }}>
+                    <div className='d-flex' style={{ justifyContent: 'space-evenly', paddingTop: '4rem' }}>
 
                         <h4>Category: {product?.category?.name}</h4>
                         <h4 style={{ color: 'Green', fontWeight: 700 }}>Price: ${product.price}</h4>

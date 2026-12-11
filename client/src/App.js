@@ -33,7 +33,7 @@ function App() {
       <Routes>
         <Route path="/" element={<VidHome />} />
 
-        <Route path="/Home" element={<Homepage />} />
+        <Route path="/home" element={<Homepage />} />
         <Route path="/search" element={<Search />} />
         <Route path="/product/:slug" element={<ProductDetails />} />
         <Route path="/categories" element={<Categories />} />

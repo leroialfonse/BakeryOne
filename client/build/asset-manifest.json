@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a8575dec.css",
+    "main.js": "/static/js/main.7f80e7c7.js",
+    "static/js/787.c4e7f8f9.chunk.js": "/static/js/787.c4e7f8f9.chunk.js",
+    "static/media/mixItUp.mp4": "/static/media/mixItUp.0f70b965122e087d9d63.mp4",
+    "static/media/bakingMess.jpg": "/static/media/bakingMess.2c99af80d4ce0b233d6a.jpg",
+    "index.html": "/index.html",
+    "main.a8575dec.css.map": "/static/css/main.a8575dec.css.map",
+    "main.7f80e7c7.js.map": "/static/js/main.7f80e7c7.js.map",
+    "787.c4e7f8f9.chunk.js.map": "/static/js/787.c4e7f8f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a8575dec.css",
+    "static/js/main.7f80e7c7.js"
+  ]
+}
