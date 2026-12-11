@@ -1,7 +1,7 @@
 import express from 'express';
 const PORT = 4000;
 // Colors error and response messages in my terminal! unneccessary, but cool.
-import colors from 'colors';
+// import colors from 'colors';
 import dotenv from 'dotenv';
 import morgan from 'morgan';
 import connectDB from './config/db.js';
@@ -11,7 +11,7 @@ import categoryRoutes from './routes/categoryRoutes.js'
 import productRoutes from './routes/productRoutes.js'
 import path from 'path';
 import { fileURLToPath } from 'url';
-import 'nwsapi';
+// import 'nwsapi';
 // const path = require('path');
 
 
@@ -28,9 +28,9 @@ connectDB();
 // REST Obj 
 const app = express();
 
-if (typeof window !== "undefined" && window.NW && window.NW.Dom) {
-    window.NW.Dom.install();
-}
+// if (typeof window !== "undefined" && window.NW && window.NW.Dom) {
+//     window.NW.Dom.install();
+// }
 
 // middlewares 
 app.use(express.json());
@@ -38,7 +38,7 @@ app.use(morgan('dev'));
 app.use(cors());
 // app.use(express.static(path.join(__dirname, 'build')))
 
-app.use(express.static(path.join(__dirname, './client/build')))
+// app.use(express.static(path.join(__dirname, './client/build')))
 
 
 
