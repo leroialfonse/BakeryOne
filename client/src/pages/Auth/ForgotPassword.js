@@ -20,7 +20,7 @@ const ForgotPassword = () => {
         // console.log(name, email, password, address, phone)
         // toast.success('Registration Successful!')
         try {
-            const res = await axios.post('/api/v1/auth/forgot-password', { email, newPassword, answer });
+            const res = await axios.post('https://sweetie-pie.onrender.com/api/v1/auth/forgot-password', { email, newPassword, answer });
             if (res && res.data.success) {
                 toast.success(res.data && res.data.message);
                 navigate('/login')

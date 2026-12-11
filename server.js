@@ -47,30 +47,33 @@ app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/category', categoryRoutes);
 app.use('/api/v1/product', productRoutes)
 
+/*
+// Commenting out for the Render build.
+// app.use('/*', function (req, res) {
 
-app.use('/*', function (req, res) {
+//     res.sendFile(path.join(__dirname, './client/build/index.html'))
+// })
 
-    res.sendFile(path.join(__dirname, './client/build/index.html'))
-})
+// app.get('/', function (req, res) {
 
-app.get('/', function (req, res) {
-
-    res.sendFile(path.join(__dirname, '*')),
-        function (err) {
-            console.log(err)
-            res.status(500).send(err)
-        }
-})
+//     res.sendFile(path.join(__dirname, '*')),
+//         function (err) {
+//             console.log(err)
+//             res.status(500).send(err)
+//         }
+// })
 
 
-app.use('/*', function (req, res) {
+// app.use('/*', function (req, res) {
 
-    res.sendFile(path.join(__dirname, '/client/build/index.html')),
-        function (err) {
-            console.log(err)
-            res.status(500).send(err)
-        }
-})
+//     res.sendFile(path.join(__dirname, '/client/build/index.html')),
+//         function (err) {
+//             console.log(err)
+//             res.status(500).send(err)
+//         }
+// })
+
+*/  
 
 // rest api
 app.get("/", (req, res) => {

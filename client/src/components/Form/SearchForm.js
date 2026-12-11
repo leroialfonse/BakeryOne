@@ -15,7 +15,7 @@ const SearchForm = () => {
 
 
         try {
-            const { data } = await axios.get(`/api/v1/product/search/${values.keyword}`)
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/search/${values.keyword}`)
             setValues({ ...values, results: data })
             navigate('/search');
         } catch (error) {

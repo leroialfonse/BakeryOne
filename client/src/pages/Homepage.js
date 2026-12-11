@@ -30,7 +30,7 @@ const Homepage = () => {
     // get all the categories
     const getAllCategories = async (req, res) => {
         try {
-            const { data } = await axios.get('/api/v1/category/get-category')
+            const { data } = await axios.get('https://sweetie-pie.onrender.com/api/v1/category/get-category')
             if (data.success)
                 setCategories(data.category);
 
@@ -51,7 +51,7 @@ const Homepage = () => {
         try {
             // Load more button
             setLoading(true)
-            const { data } = await axios.get(`/api/v1/product/product-list/${page}`)
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/product-list/${page}`)
             // Load more button 
             setLoading(false)
 
@@ -68,7 +68,7 @@ const Homepage = () => {
     //  Get a total count of all the items to display on the page.
     const getTotal = async () => {
         try {
-            const { data } = await axios.get('/api/v1/product/product-count')
+            const { data } = await axios.get('https://sweetie-pie.onrender.com/api/v1/product/product-count')
             setTotal(data?.total)
         } catch (error) {
             console.log(error)
@@ -85,7 +85,7 @@ const Homepage = () => {
     const loadMore = async () => {
         try {
             setLoading(true);
-            const { data } = await axios.get(`/api/v1/product/product-list/${page}`)
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/product-list/${page}`)
             setLoading(false);
             setProducts([...products, ...data?.products]);
 

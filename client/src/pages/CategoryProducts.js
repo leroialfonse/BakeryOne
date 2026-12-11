@@ -29,7 +29,7 @@ const CategoryProducts = () => {
     const getProductsByCategory = async () => {
 
         try {
-            const { data } = await axios.get(`/api/v1/product/product-category/${params.slug}`)
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/product-category/${params.slug}`)
             setProducts(data?.products)
             setCategory(data?.category)
         } catch (error) {

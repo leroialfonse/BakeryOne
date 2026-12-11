@@ -13,7 +13,7 @@ const Products = () => {
     // Get all the products
     const getAllProducts = async () => {
         try {
-            const { data } = await axios.get('/api/v1/product/get-product')
+            const { data } = await axios.get('https://sweetie-pie.onrender.com/api/v1/product/get-product')
             setProducts(data.products);
         } catch (error) {
             console.log(error)
@@ -44,7 +44,7 @@ const Products = () => {
                                 <Link key={p._id} to={`/dashboard/admin/product/${p.slug}`} className="product-link">
                                     <div className="card m-2" style={{ width: '16rem' }}  >
 
-                                        <img src={`/api/v1/product/product-photo/${p._id}`}
+                                        <img src={`https://sweetie-pie.onrender.com/api/v1/product/product-photo/${p._id}`}
                                             className="card-img-top"
                                             style={{ maxHeight: '18rem', padding: '.3rem', borderRadius: '12px' }}
 

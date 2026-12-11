@@ -30,7 +30,7 @@ const ProductDetails = () => {
 
     const getProduct = async () => {
         try {
-            const { data } = await axios.get(`/api/v1/product/get-one-product/${params.slug}`);
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/get-one-product/${params.slug}`);
             setProduct(data?.product)
             getSimilarProducts(data?.product._id, data?.product.category._id)
         } catch (error) {
@@ -41,7 +41,7 @@ const ProductDetails = () => {
     // Show a few similar products.
     const getSimilarProducts = async (pid, cid) => {
         try {
-            const { data } = await axios.get(`/api/v1/product/similar-products/${pid}/${cid}`);
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/similar-products/${pid}/${cid}`);
             setRelated(data?.products);
         } catch (error) {
             console.log(error)
@@ -58,7 +58,7 @@ const ProductDetails = () => {
                 <div className='col-md-6'>
 
 
-                    <img src={`/api/v1/product/product-photo/${product._id}`}
+                    <img src={`https://sweetie-pie.onrender.com/api/v1/product/product-photo/${product._id}`}
                         className="card-img-top detail-image"
                         alt={product.name}
                         height='75%'
@@ -99,7 +99,7 @@ const ProductDetails = () => {
 
                         <div className="card m-2" style={{ width: '18rem' }}  >
 
-                            <img src={`/api/v1/product/product-photo/${p._id}`}
+                            <img src={`https://sweetie-pie.onrender.com/api/v1/product/product-photo/${p._id}`}
                                 className="card-img-top"
                                 style={{ maxHeight: '18rem', padding: '.3rem', borderRadius: '12px' }}
 

@@ -25,7 +25,7 @@ const AdminOrders = () => {
 
     const getOrders = async () => {
         try {
-            const { data } = await axios.get("/api/v1/auth/all-orders");
+            const { data } = await axios.get("https://sweetie-pie.onrender.com/api/v1/auth/all-orders");
             setOrders(data)
             // alert(...orders)
         } catch (error) {
@@ -41,7 +41,7 @@ const AdminOrders = () => {
 
     const handleStatusUpdate = async (orderId, value) => {
         try {
-            const { value } = await axios.put(`/api/v1/auth/order-status/${orderId}`, { status: value })
+            const { value } = await axios.put(`https://sweetie-pie.onrender.com/api/v1/auth/order-status/${orderId}`, { status: value })
             getOrders();
         } catch (error) {
             console.log(error)

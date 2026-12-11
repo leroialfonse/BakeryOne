@@ -41,7 +41,7 @@ const UpdateProduct = () => {
     // Get a single product
     const getSingleProduct = async () => {
         try {
-            const { data } = await axios.get(`/api/v1/product/get-one-product/${params.slug}`);
+            const { data } = await axios.get(`https://sweetie-pie.onrender.com/api/v1/product/get-one-product/${params.slug}`);
             setName(data.product.name);
             setId(data.product._id);
             setDescription(data.product.description);
@@ -68,7 +68,7 @@ const UpdateProduct = () => {
     //get all categories.
     const getAllCategories = async (req, res) => {
         try {
-            const { data } = await axios.get('/api/v1/category/get-category')
+            const { data } = await axios.get('https://sweetie-pie.onrender.com/api/v1/category/get-category')
             if (data?.success)
                 setCategories(data?.category);
 
@@ -96,7 +96,7 @@ const UpdateProduct = () => {
             photo && productData.append('photo', photo)
             productData.append('category', category)
 
-            const { data } = await axios.put(`/api/v1/product/update-product/${id}`, productData)
+            const { data } = await axios.put(`https://sweetie-pie.onrender.com/api/v1/product/update-product/${id}`, productData)
 
             if (data?.success) {
                 toast.success('Product Updated!')
@@ -117,7 +117,7 @@ const UpdateProduct = () => {
             // propmt to check if the user wants to delete 
             let answer = window.prompt('Are you sure you want to delete this product?');
             if (!answer) return;
-            const { data } = await axios.delete(`/api/v1/product/delete-product/${id}`);
+            const { data } = await axios.delete(`https://sweetie-pie.onrender.com/api/v1/product/delete-product/${id}`);
             toast.success('Product deleted!')
             navigate('/dashboard/admin/products');
         } catch (error) {

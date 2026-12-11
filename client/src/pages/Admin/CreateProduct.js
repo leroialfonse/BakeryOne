@@ -37,7 +37,7 @@ const CreateProduct = () => {
     //get all categories.
     const getAllCategories = async (req, res) => {
         try {
-            const { data } = await axios.get('/api/v1/category/get-category')
+            const { data } = await axios.get('https://sweetie-pie.onrender.com/api/v1/category/get-category')
             if (data?.success)
                 setCategories(data?.category);
 
@@ -65,7 +65,7 @@ const CreateProduct = () => {
             photo && productData.append('photo', photo)
             productData.append('category', category)
 
-            const { data } = await axios.post('/api/v1/product/create-product', productData)
+            const { data } = await axios.post('https://sweetie-pie.onrender.com/api/v1/product/create-product', productData)
 
             if (data?.success) {
                 toast.success('New Product Created!')
